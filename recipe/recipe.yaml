@@ -1,5 +1,5 @@
 context:
-  version: "0.2.0"
+  version: "0.3.0"
 
 package:
   name: bytestruct
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bytestruct/bytestruct-${{ version }}.tar.gz
-  sha256: ef0767fe48c0be9b2e4585565d8b28959fa04c93256ddeb7efbbd1b8f5998011
+  sha256: fddfa9b12d5f71c322fe6814bab3648de4cc2eddf630e0e75692332311f3f0ce
 
 build:
   number: 0
